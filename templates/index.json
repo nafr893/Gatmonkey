@@ -167,7 +167,7 @@
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<h1>THE PERFECT&nbsp;STOCKING STUFFER</h1>",
+                "text": "<h1>STOCKING STUFFERS</h1>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",

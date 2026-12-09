@@ -163,38 +163,11 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "text_J6FMGb": {
-              "type": "text",
-              "name": "t:names.heading",
-              "settings": {
-                "text": "<h1>STOCKING STUFFERS</h1>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "h2",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground-heading)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
             "text_xndtcf": {
               "type": "text",
               "name": "t:names.text",
-              "disabled": true,
               "settings": {
-                "text": "<p><strong>All day comfort and quick access to your rifle.&nbsp;</strong></p>",
+                "text": "<p><strong>The Perfect</strong></p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -215,11 +188,37 @@
                 "padding-inline-end": 0
               },
               "blocks": {}
+            },
+            "text_J6FMGb": {
+              "type": "text",
+              "name": "t:names.heading",
+              "settings": {
+                "text": "<h1>STOCKING STUFFER</h1>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h2",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground-heading)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
             }
           },
           "block_order": [
-            "text_J6FMGb",
-            "text_xndtcf"
+            "text_xndtcf",
+            "text_J6FMGb"
           ]
         },
         "button_NibbWd": {
